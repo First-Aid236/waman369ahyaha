@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>وَمَنْ أَحْيَاهَا | مغامرة الإنقاذ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">+</span><div><strong>وَمَنْ أَحْيَاهَا</strong><small>محاكاة تفاعلية للإسعافات الأولية</small></div></div>
+  <div class="status"><span class="dot"></span> وضع التدريب</div>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div class="hero-copy"><p class="eyebrow">تعلّم · تفاعل · استجب</p><h1>خطوة تانية<br><em>ممكن تفرق.</em></h1><p class="lead">ادخل مواقف طوارئ تفاعلية، افحص المشهد، استخدم الأدوات المتاحة، واتخذ قراراتك خطوة بخطوة.</p><button class="primary" id="startBtn">ابدأ التجربة ←</button></div>
+    <div class="hero-art" aria-label="رمز الإسعافات الأولية"><div class="art-ring"><span class="big-plus">+</span><span class="art-label">وَمَنْ أَحْيَاهَا</span></div><small>استجب بثقة · سلامة أولًا</small></div>
+    <p class="disclaimer">✚ تجربة تعليمية للتدريب والتوعية فقط، لا تغني عن التدريب العملي المعتمد أو الاتصال بالطوارئ.</p>
+  </section>
+
+  <section id="game" class="game hidden">
+    <div class="game-head"><button class="subtle" id="homeBtn">⌂ الرئيسية</button><div class="progress-wrap"><span id="score">0 / 5 ★</span><div class="progress"><i id="progressBar"></i></div><span id="levelLabel">MISSION 01 / 05</span></div><button class="subtle" id="restartBtn">↻ إعادة</button></div>
+    <div class="scene-wrap"><div class="scene" id="scene"><div class="window-shape"></div><div class="scene-floor"></div><div class="table-shape"><i></i></div><div class="person standing"><b></b><span></span><i></i></div><div class="person fallen"><b></b><span></span><i></i></div><div class="speech" id="speech">لقد سقط شخص أمامك!</div><button class="hotspot h1" data-tool="scene">⌕<small>افحص المكان</small></button><button class="hotspot h2" data-tool="call">☎<small>اطلب المساعدة</small></button><button class="hotspot h3" data-tool="kit">✚<small>حقيبة الإسعاف</small></button><div class="scene-hint">اضغط على العناصر لاستكشاف المشهد</div></div></div>
+    <div class="panels"><article class="panel choices"><h3>🎯 اختر الإجراء</h3><p id="prompt">ابدأ بتأمين المكان قبل الاقتراب من المصاب.</p><div id="options" class="options"></div><div id="feedback" class="feedback" aria-live="polite"></div><button id="nextBtn" class="primary hidden">المهمة التالية ←</button></article><article class="panel mission"><span class="tag" id="missionTag">MISSION 01 / 05</span><h2 id="missionTitle">تأمين المكان</h2><p id="missionText"></p><p class="tiny">تذكّر: اتبع تدريبك المعتمد وتعليمات خدمات الطوارئ.</p></article></div>
+  </section>
+
+  <section class="about" id="about"><div class="about-message"><span class="eyebrow">رسالتنا</span><h2>عن اللعبة</h2><p>«وَمَنْ أَحْيَاهَا» تجربة تعليمية تفاعلية تهدف إلى نشر الوعي بأساسيات الإسعافات الأولية، من خلال مواقف تحاكي حالات الطوارئ. تمنح اللعبة اللاعب فرصة لاستكشاف المشهد، واختيار الأدوات المناسبة، واتخاذ القرارات خطوة بخطوة؛ لأن المعرفة والتصرف السليم في الوقت المناسب قد يصنعان فارقًا وينقذان حياة.</p></div><div class="team"><span class="eyebrow">فريق العمل</span><h2>مُطوّرات اللعبة</h2><div class="team-grid"><div class="member"> <span>●</span> سلمى وليد الدويك</div><div class="member"><span>●</span> مريم إبراهيم الجمل</div><div class="member"><span>●</span> ياسمين وهدان المهدي</div><div class="member"><span>●</span> هاجر وائل المهدي</div><div class="member wide"><span>●</span> سلوى عبد البديع قاعود</div></div></div></section>
+</main>
+<footer>للتدريب والتوعية فقط، ليست شهادة إسعافات معتمدة. في الطوارئ بمصر اتصل بالإسعاف 123.</footer>
+<script src="script.js"></script>
+</body></html>
